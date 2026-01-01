@@ -13,8 +13,8 @@ This interactive dashboard provides a 360-degree view of the insurance portfolio
 
 ### 📸 Dashboard Preview
 
-> ![Dashboard Screenshot](assets/dashboard_preview1.png)
-> ![Dashboard Screenshot](assets/dashboard_preview2.png)
+> ![Dashboard Screenshot](dashboard_preview1.png)
+> ![Dashboard Screenshot](dashboard_preview2.png)
 ---
 
 ## 📌 Problem Statement
@@ -80,5 +80,6 @@ The dataset contains **10,004 records** of policyholders with the following key 
 
 ## 🤝 Contributing
 Contributions are welcome! Please create a Pull Request for any suggestions or improvements.
+
 
 **Author:** [Vedant Pawar]
